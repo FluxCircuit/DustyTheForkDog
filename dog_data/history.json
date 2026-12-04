@@ -6175,6 +6175,22 @@
         "special": "none"
       },
       "story": "Your dog evolved! Changes: accessory: simple_hat \u2192 none"
+    },
+    {
+      "timestamp": "2026-12-04T00:46:33.610862",
+      "dna_hash": "b99261505dd4ce0d",
+      "generation": 2,
+      "mutation_count": 80,
+      "rarity_score": 25.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "curious",
+        "accessory": "none",
+        "pattern": "gradient",
+        "background": "green_grass",
+        "special": "none"
+      },
+      "story": "Your dog evolved! Changes: background: white \u2192 green_grass"
     }
   ]
 }
