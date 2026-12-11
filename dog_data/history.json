@@ -6287,6 +6287,22 @@
         "special": "none"
       },
       "story": "Your dog evolved! Changes: face_expression: curious \u2192 neutral"
+    },
+    {
+      "timestamp": "2026-12-11T14:40:37.683900",
+      "dna_hash": "c9b2b687d200d98e",
+      "generation": 2,
+      "mutation_count": 83,
+      "rarity_score": 25.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "neutral",
+        "accessory": "bandana",
+        "pattern": "gradient",
+        "background": "green_grass",
+        "special": "none"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
