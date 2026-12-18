@@ -6399,6 +6399,22 @@
         "special": "none"
       },
       "story": "Your dog evolved! Changes: pattern: gradient \u2192 solid"
+    },
+    {
+      "timestamp": "2026-12-18T04:55:11.456641",
+      "dna_hash": "c9b2b687d200d98e",
+      "generation": 2,
+      "mutation_count": 88,
+      "rarity_score": 25.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "neutral",
+        "accessory": "bandana",
+        "pattern": "gradient",
+        "background": "green_grass",
+        "special": "none"
+      },
+      "story": "Your dog evolved! Changes: pattern: solid \u2192 gradient"
     }
   ]
 }
