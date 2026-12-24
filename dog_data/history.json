@@ -6495,6 +6495,22 @@
         "special": "none"
       },
       "story": "Your dog evolved! Changes: background: sunset \u2192 white"
+    },
+    {
+      "timestamp": "2026-12-24T05:44:17.555953",
+      "dna_hash": "d4790f3d1ce5f6ee",
+      "generation": 2,
+      "mutation_count": 94,
+      "rarity_score": 25.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "neutral",
+        "accessory": "bandana",
+        "pattern": "spots",
+        "background": "white",
+        "special": "none"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
