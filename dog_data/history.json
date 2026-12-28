@@ -6559,6 +6559,22 @@
         "special": "none"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-28T05:49:24.888872",
+      "dna_hash": "8ce34a718d1483ef",
+      "generation": 2,
+      "mutation_count": 97,
+      "rarity_score": 25.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "neutral",
+        "accessory": "bow",
+        "pattern": "spots",
+        "background": "sunset",
+        "special": "none"
+      },
+      "story": "Your dog evolved! Changes: accessory: bandana \u2192 bow"
     }
   ]
 }
